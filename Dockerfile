@@ -18,7 +18,7 @@ RUN pip install --upgrade pip && \
 COPY . .
 
 # ✅ Ensure the model file is copied correctly
-COPY Employee_Attrition_Model.pkl ./Employee_Attrition_Model.pkl
+COPY Employee_Attrition_Model.pkl ./EmployeeAttritionAPI/
 
 # 🌐 Expose ports for FastAPI (8000) and Streamlit (8501)
 EXPOSE 8000
